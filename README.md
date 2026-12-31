@@ -1,16 +1,13 @@
-<!--
-  GitHub Profile README for @ambalavanan-m
-  Analytics cards are generated dynamically from public GitHub activity.
--->
+<!-- Profile README: @ambalavanan-m -->
 
 <div align="center">
 
-# Hey there! I'm Ambalavanan M 👋
+# Hi, I'm Ambalavanan M 👋
 
-### Developer · Lifelong Learner · Open-Source Enthusiast
+### Developer | Builder | Lifelong Learner
 
-[![GitHub followers](https://img.shields.io/github/followers/ambalavanan-m?label=Followers&style=for-the-badge&logo=github)](https://github.com/ambalavanan-m)
-[![Profile views](https://komarev.com/ghpvc/?username=ambalavanan-m&style=for-the-badge&color=blueviolet)](https://github.com/ambalavanan-m)
+[![GitHub](https://img.shields.io/badge/GitHub-ambalavanan--m-181717?style=for-the-badge&logo=github)](https://github.com/ambalavanan-m)
+[![Repositories](https://img.shields.io/badge/Explore-Repositories-0969DA?style=for-the-badge&logo=github)](https://github.com/ambalavanan-m?tab=repositories)
 
 </div>
 
@@ -18,79 +15,90 @@
 
 ## 👨‍💻 About Me
 
-- 🌱 Focused on continuous learning and building practical projects.
-- 🛠️ Interested in creating useful, maintainable software.
-- 🤝 Open to learning with others and contributing to meaningful projects.
-- 🎯 Working toward consistent growth through hands-on development.
+I enjoy building practical software, exploring new technologies, and turning ideas into working projects.
 
-> **Build. Learn. Improve. Repeat.**
+- 🚀 Building and improving applications across different domains.
+- 🧠 Exploring AI-powered tools, automation, and full-stack development.
+- 🤝 Interested in collaboration, open source, and continuous learning.
+- 📈 Focused on writing better code and shipping useful projects.
 
-## 🚀 Current Focus
+## 🛠️ Areas of Interest
 
-- Strengthening programming and software-development fundamentals.
-- Turning ideas into practical, well-documented projects.
-- Exploring open-source workflows and collaborative development.
-- Improving code quality, problem-solving, and consistency.
+- Full-stack and web application development
+- Artificial intelligence and RAG-based applications
+- Developer tools and automation
+- Productivity and learning platforms
+- UI/UX and user-focused product development
 
-## 🧰 Tech Stack
+## 🚀 Selected Projects
 
-_Add the languages, frameworks, databases, and tools you actively use here. These badges are intentionally left out until your actual stack is confirmed._
+A few repositories you can explore:
 
-## 📊 GitHub Dashboard
+| Project | What to explore |
+|---|---|
+| [DeskSprout](https://github.com/ambalavanan-m/desksprout) | Productivity / desktop project |
+| [Am-RAG](https://github.com/ambalavanan-m/Am-RAG) | Retrieval-augmented generation |
+| [OpenJarvis](https://github.com/ambalavanan-m/OpenJarvis) | AI / assistant project |
+| [BitChord](https://github.com/ambalavanan-m/BitChord) | Music-related project |
+| [Echo-Music](https://github.com/ambalavanan-m/Echo-Music) | Music application |
+| [ATS-Resume](https://github.com/ambalavanan-m/ATS-Resume) | Resume / ATS project |
+| [Crisis Response Command Center](https://github.com/ambalavanan-m/crisis-response-command-center) | Crisis response project |
+| [QR Generation](https://github.com/ambalavanan-m/Qr-generation) | QR code utility |
 
-<div align="center">
+[**Browse all public repositories →**](https://github.com/ambalavanan-m?tab=repositories)
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=ambalavanan-m&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub statistics for Ambalavanan M" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ambalavanan-m&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
-
-<img width="70%" src="https://streak-stats.demolab.com?user=ambalavanan-m&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ambalavanan-m&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
-
-</div>
-
-## 🏆 GitHub Highlights
-
-<div align="center">
-
-[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=ambalavanan-m&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
-## 📌 Featured Projects
-
-Explore my repositories and pinned projects:
-
-[![Repositories](https://img.shields.io/badge/Explore-My%20Repositories-181717?style=for-the-badge&logo=github)](https://github.com/ambalavanan-m?tab=repositories)
-
-_Pin your best projects on your GitHub profile to showcase them here._
-
-## 🗓️ 2026 Growth Milestones
-
-A checklist to track this year's progress. Update each item as you complete it.
-
-- [ ] **Q1 · Foundations:** Strengthen core programming concepts and problem-solving.
-- [ ] **Q2 · Build:** Complete and document practical projects.
-- [ ] **Q3 · Collaborate:** Make meaningful open-source contributions and work with Git.
-- [ ] **Q4 · Showcase:** Polish a portfolio of projects and reflect on technical growth.
-
-## 🤝 Connect
+## 📈 GitHub Activity
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-ambalavanan--m-181717?style=for-the-badge&logo=github)](https://github.com/ambalavanan-m)
-
-_Open to sharing ideas, learning, and building together._
+[![Contribution graph](https://ghchart.rshah.org/409ba5/ambalavanan-m)](https://github.com/ambalavanan-m)
 
 </div>
+
+- [View my contribution activity](https://github.com/ambalavanan-m)
+- [View all repositories](https://github.com/ambalavanan-m?tab=repositories)
+- [View my commit activity](https://github.com/ambalavanan-m?tab=overview)
+
+---
+
+## 🏁 2026 — Year-End GitHub Summary
+
+<div align="center">
+
+### A year of building, learning, and shipping
+
+</div>
+
+### Repository portfolio
+
+| Metric | Count |
+|---|---:|
+| **Total repositories** | **100** |
+| 🌐 Public repositories | **41** |
+| 🔒 Private repositories | **59** |
+
+<sub>Repository totals reflect the repositories accessible through the connected GitHub account when this README was updated. Private repository names and contents are intentionally not published here.</sub>
+
+### Contributions & commits
+
+- **Contribution calendar:** [Open GitHub contribution activity](https://github.com/ambalavanan-m)
+- **Commits:** [Explore 2026 commit history](https://github.com/search?q=author%3Aambalavanan-m+committer-date%3A2026-01-01..2026-12-31&type=commits)
+- **Repositories created and maintained:** [Explore repository portfolio](https://github.com/ambalavanan-m?tab=repositories)
+
+<sub>GitHub's contribution total can include activity beyond commits (such as pull requests and issues) and may include private contributions when enabled in profile settings. The commit search link opens GitHub's year-filtered results; the exact total is best read directly there rather than displaying an unverified number.</sub>
+
+### 2026 highlights
+
+- Built and maintained a broad portfolio of public and private repositories.
+- Worked across AI, productivity, web, and developer-tool projects.
+- Continued improving projects through iterative development and releases.
 
 ---
 
 <div align="center">
 
-### Thanks for visiting! ⭐
+**Thanks for visiting my profile!** ⭐
 
-_If something here interests you, feel free to explore my repositories._
+[GitHub](https://github.com/ambalavanan-m) · [Repositories](https://github.com/ambalavanan-m?tab=repositories)
 
 </div>
