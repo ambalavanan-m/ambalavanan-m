@@ -32,18 +32,15 @@ I enjoy building practical software, exploring new technologies, and turning ide
 
 ## 🚀 Selected Projects
 
-A few repositories you can explore:
+Original repositories only — forked repositories have been excluded.
 
 | Project | What to explore |
 |---|---|
-| [DeskSprout](https://github.com/ambalavanan-m/desksprout) | Productivity / desktop project |
-| [Am-RAG](https://github.com/ambalavanan-m/Am-RAG) | Retrieval-augmented generation |
-| [OpenJarvis](https://github.com/ambalavanan-m/OpenJarvis) | AI / assistant project |
-| [BitChord](https://github.com/ambalavanan-m/BitChord) | Music-related project |
-| [Echo-Music](https://github.com/ambalavanan-m/Echo-Music) | Music application |
-| [ATS-Resume](https://github.com/ambalavanan-m/ATS-Resume) | Resume / ATS project |
-| [Crisis Response Command Center](https://github.com/ambalavanan-m/crisis-response-command-center) | Crisis response project |
-| [QR Generation](https://github.com/ambalavanan-m/Qr-generation) | QR code utility |
+| [DeskSprout](https://github.com/ambalavanan-m/desksprout) | Lightweight offline animated desktop pet for Windows |
+| [Am-RAG](https://github.com/ambalavanan-m/Am-RAG) | Chat with your documents using a local RAG pipeline |
+| [ATS-Resume](https://github.com/ambalavanan-m/ATS-Resume) | Resume and applicant-tracking project |
+| [Crisis Response Command Center](https://github.com/ambalavanan-m/crisis-response-command-center) | Emergency response coordination project |
+| [QR Generation](https://github.com/ambalavanan-m/Qr-generation) | QR code generation utility |
 
 [**Browse all public repositories →**](https://github.com/ambalavanan-m?tab=repositories)
 
